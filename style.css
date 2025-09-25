@@ -1,0 +1,165 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "League Spartan", sans-serif;
+}
+
+.header {
+  width: 100%;
+}
+
+.carousel {
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+}
+
+.slides {
+  display: flex;
+  width: 100%;
+  transition: transform 0.5s ease-in-out;
+}
+
+.content-carousel {
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+}
+
+.content-slides {
+  display: flex;
+  width: 100%;
+  transition: transform 0.5s ease-in-out;
+}
+
+.available-section {
+  min-width: 100%;
+  padding-inline: 3rem;
+  margin-block: 3rem;
+}
+
+.available-section h1 {
+  font-size: clamp(1rem, 8vw, 3rem);
+}
+
+.available-section p {
+  margin-block: 1rem;
+  line-height: 1.5rem;
+  color: hsl(0, 0%, 63%);
+}
+
+.slides picture,
+.slides img {
+  min-width: 100%;
+}
+
+.logo-div {
+  display: flex;
+  gap: 10rem;
+  position: absolute;
+  top: 2rem;
+  left: 2rem;
+  width: 80%;
+}
+
+.desktop-view {
+  display: none;
+}
+
+.icon-menu-open {
+  width: 5%;
+}
+
+.logo {
+  width: 15%;
+  margin-inline: auto;
+}
+
+.angle-btns {
+  display: flex;
+  border: 1px solid black;
+  position: absolute;
+  bottom: 0;
+  right: 1px;
+}
+
+.angle-btns img {
+  width: 70%;
+}
+
+.angle-btn-div {
+  background-color: black;
+  padding-inline: 0.7rem;
+  padding-block: 0.4rem;
+}
+
+.angle-btn-div:hover {
+    cursor: pointer;
+    background-color: rgba(255, 255, 255, 0.2);
+    border: none;
+}
+
+.shop-div {
+  display: flex;
+  gap: 2rem;
+  align-items: center;
+  cursor: pointer;
+}
+
+.shop-div span {
+  font-weight: bold;
+  letter-spacing: 0.8rem;
+  margin-block: 1rem;
+}
+
+.main img {
+  width: 100%;
+}
+
+.about-furniture {
+  margin-block: 3rem;
+  width: 80%;
+  margin-inline: auto;
+}
+
+.about-furniture h2 {
+  margin-block: 1rem;
+  font-weight: 400;
+  letter-spacing: 2px;
+}
+
+.about-furniture p {
+  line-height: 1.5rem;
+  color: hsl(0, 0%, 63%);
+}
+
+.mobile-menu {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: white;
+  padding: 2rem;
+  position: fixed;
+  top: 0;
+  width: 100%;
+}
+
+.mobile-menu img {
+  width: clamp(1rem, 4%, 1.3rem);
+}
+
+.mobile-menu nav {
+  display: flex;
+  gap: 1rem;
+}
+
+.mobile-menu nav a {
+  text-decoration: none;
+  color: black;
+  font-weight: bold;
+}
+
+.hidden {
+  display: none;
+}

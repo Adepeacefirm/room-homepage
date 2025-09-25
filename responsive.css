@@ -1,0 +1,82 @@
+@media (min-width: 640px) {
+  .mobile-menu {
+    padding: 2.5rem 4rem;
+  }
+}
+
+@media (min-width: 1000px) {
+  .icon-menu-open {
+    display: none;
+  }
+
+  .mobile-menu {
+    display: none;
+  }
+
+  .desktop-view {
+    display: flex;
+    gap: 2rem;
+  }
+  .desktop-view a {
+    position: relative;
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    padding-bottom: 5px;
+  }
+
+  .desktop-view a::after {
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 2px;
+    left: 50%;
+    bottom: 0;
+    background-color: white;
+    transition: width 0.3s ease;
+  }
+
+  .desktop-view a:hover::after {
+    width: 50%; 
+    left: 25%;
+  }
+
+  .logo {
+    width: 10%;
+  }
+
+  .logo-div {
+    flex-direction: row-reverse;
+    gap: 0.5rem;
+    padding-inline: 5rem;
+    margin-left: -4rem;
+    left: 0;
+    width: 100%;
+  }
+
+  .header {
+    display: flex;
+  }
+  .content-carousel {
+    padding: 3rem;
+  }
+
+  .angle-btn-div {
+    padding: 1rem;
+  }
+
+  .main {
+    display: grid;
+    grid-template-columns: 1fr 2fr 1fr;
+    gap: 2px;
+  }
+
+  .main-img-1 img,
+  .main-img-2 img {
+    width: 100%;
+  }
+
+  .about-furniture {
+    margin-block: 0;
+  }
+}
